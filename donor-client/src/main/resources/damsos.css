@@ -1,0 +1,116 @@
+/* DamSOS - thème : bleu marine + turquoise, cartes blanches */
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #F1F5F9;
+    -fx-accent: #0E9F8E;
+    -fx-focus-color: #0E9F8E;
+    -fx-faint-focus-color: transparent;
+}
+.label { -fx-text-fill: #1E293B; }
+
+/* ---------- en-tête ---------- */
+.header { -fx-background-color: linear-gradient(to right, #0B2545, #13315C); -fx-padding: 14 24; }
+.brand { -fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: white; }
+.subtitle { -fx-font-size: 12px; -fx-text-fill: #A5B4CB; }
+.header-name { -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: white; }
+
+/* ---------- cartes ---------- */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-padding: 18;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.10), 14, 0, 0, 3);
+}
+.card-title { -fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #0B2545; }
+.field-label { -fx-font-size: 11px; -fx-font-weight: bold; -fx-text-fill: #64748B; }
+.muted { -fx-text-fill: #64748B; }
+.kpi-title { -fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: #64748B; }
+.kpi-value { -fx-font-size: 30px; -fx-font-weight: bold; -fx-text-fill: #0E9F8E; }
+.stat-value { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #0B2545; }
+.stat-title { -fx-font-size: 11px; -fx-text-fill: #64748B; }
+.profile-name { -fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #0B2545; }
+.empty-title { -fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #475569; }
+
+/* ---------- boutons ---------- */
+.button {
+    -fx-background-color: #E2E8F0; -fx-text-fill: #0B2545; -fx-font-weight: bold;
+    -fx-background-radius: 8; -fx-padding: 8 16; -fx-cursor: hand;
+}
+.button:hover { -fx-background-color: #CBD5E1; }
+.button-primary { -fx-background-color: #0E9F8E; -fx-text-fill: white; }
+.button-primary:hover { -fx-background-color: #0B7A6E; }
+.button-danger { -fx-background-color: #FEE2E2; -fx-text-fill: #B91C1C; }
+.button-danger:hover { -fx-background-color: #FECACA; }
+.button-ghost { -fx-background-color: rgba(255,255,255,0.15); -fx-text-fill: white; }
+.button-ghost:hover { -fx-background-color: rgba(255,255,255,0.28); }
+
+/* ---------- champs ---------- */
+.text-field {
+    -fx-background-color: white; -fx-background-radius: 8; -fx-border-radius: 8;
+    -fx-border-color: #CBD5E1; -fx-padding: 8 10;
+}
+.text-field:focused { -fx-border-color: #0E9F8E; }
+.combo-box-base {
+    -fx-background-color: white; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #CBD5E1;
+}
+.combo-box-base:focused { -fx-border-color: #0E9F8E; }
+.spinner { -fx-background-radius: 8; }
+
+/* ---------- onglets ---------- */
+.tab-pane > .tab-header-area > .tab-header-background { -fx-background-color: transparent; }
+.tab-pane > .tab-header-area > .headers-region > .tab {
+    -fx-background-color: transparent; -fx-padding: 8 20;
+    -fx-border-color: transparent transparent transparent transparent;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab .tab-label { -fx-font-weight: bold; -fx-text-fill: #64748B; -fx-font-size: 14px; }
+.tab-pane > .tab-header-area > .headers-region > .tab:selected { -fx-border-color: transparent transparent #0E9F8E transparent; -fx-border-width: 0 0 3 0; }
+.tab-pane > .tab-header-area > .headers-region > .tab:selected .tab-label { -fx-text-fill: #0E9F8E; }
+.tab-pane > .tab-content-area { -fx-background-color: transparent; }
+
+/* ---------- tableaux ---------- */
+.table-view {
+    -fx-background-color: white; -fx-background-radius: 8; -fx-border-radius: 8;
+    -fx-border-color: #E2E8F0; -fx-table-cell-border-color: #EEF2F6;
+}
+.table-view .column-header-background { -fx-background-color: #F8FAFC; -fx-background-radius: 8 8 0 0; }
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: #F8FAFC; -fx-size: 40; -fx-border-color: transparent transparent #E2E8F0 transparent;
+}
+.table-view .column-header .label { -fx-text-fill: #475569; -fx-font-weight: bold; -fx-alignment: center-left; }
+.table-row-cell { -fx-cell-size: 44; -fx-background-color: white; }
+.table-row-cell:odd { -fx-background-color: #FAFCFE; }
+.table-row-cell:selected { -fx-background-color: #D5F1EE; }
+.table-row-cell:selected .table-cell { -fx-text-fill: #0B2545; }
+.table-cell { -fx-alignment: center-left; -fx-text-fill: #1E293B; -fx-padding: 0 8; }
+.progress-bar { -fx-accent: #0E9F8E; }
+
+/* ---------- badges ---------- */
+.chip { -fx-background-radius: 20; -fx-padding: 3 12; -fx-font-size: 12px; -fx-font-weight: bold; }
+.chip-ok   { -fx-background-color: #DCFCE7; -fx-text-fill: #166534; }
+.chip-warn { -fx-background-color: #FEF3C7; -fx-text-fill: #92400E; }
+.chip-err  { -fx-background-color: #FEE2E2; -fx-text-fill: #B91C1C; }
+.chip-info { -fx-background-color: #E0E7FF; -fx-text-fill: #3730A3; }
+.chip-dark { -fx-background-color: rgba(255,255,255,0.18); -fx-text-fill: white; }
+
+/* ---------- écran de connexion ---------- */
+.login-bg { -fx-background-color: linear-gradient(to bottom right, #0B2545, #134074); }
+.login-card { -fx-background-color: white; -fx-background-radius: 16; -fx-padding: 30;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 30, 0, 0, 8); }
+.login-title { -fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #0B2545; }
+.error-text { -fx-text-fill: #B91C1C; }
+
+/* ---------- alertes donneur ---------- */
+.list-view { -fx-background-color: transparent; -fx-background-insets: 0; -fx-padding: 0; }
+.list-view .list-cell { -fx-background-color: transparent; -fx-padding: 5 2; }
+.list-view .list-cell:filled:selected { -fx-background-color: transparent; }
+.alert-card {
+    -fx-background-color: white; -fx-background-radius: 10; -fx-padding: 14 16;
+    -fx-border-radius: 10; -fx-border-width: 1 1 1 6;
+    -fx-border-color: #E2E8F0 #E2E8F0 #E2E8F0 #94A3B8;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.08), 10, 0, 0, 2);
+}
+.alert-card.alert-critique { -fx-border-color: #E2E8F0 #E2E8F0 #E2E8F0 #DC2626; }
+.alert-card.alert-urgent   { -fx-border-color: #E2E8F0 #E2E8F0 #E2E8F0 #F59E0B; }
+.alert-card.alert-normal   { -fx-border-color: #E2E8F0 #E2E8F0 #E2E8F0 #0E9F8E; }
+.alert-title { -fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #0B2545; }
